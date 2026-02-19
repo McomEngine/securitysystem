@@ -1,0 +1,147 @@
+/* ──────────────────────────────────────────────
+   Scanit v3 - Professional Security Monitor 2026
+   Clean, dense, scalable for 10+ cameras
+──────────────────────────────────────────────── */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+QMainWindow {
+    background: #0a0c17;
+    color: #d8e0f5;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+QWidget {
+    font-size: 13px;
+}
+
+/* ── Başlıklar ── sade ve küçük ── */
+QLabel#title_left,
+QLabel#title_right {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #70e0c0;
+    background: rgba(80, 200, 160, 0.08);
+    border: 1px solid rgba(80, 200, 160, 0.25);
+    border-radius: 6px;
+    padding: 6px 12px;
+    margin: 4px 0 10px 0;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+QLabel#fps_label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #70e0c0;
+    background: rgba(80, 200, 160, 0.10);
+    border: 1px solid rgba(80, 200, 160, 0.28);
+    border-radius: 6px;
+    padding: 6px 12px;
+    margin: 8px 0 12px 0;
+    text-align: center;
+}
+
+/* ── Kamera çerçeveleri ── daha sıkı ve profesyonel ── */
+QFrame#camera_frame {
+    background: #0f1325;
+    border: 1px solid #2a3655;
+    border-radius: 8px;
+    padding: 6px 6px 4px 6px;          /* üst-alt boşluğu azaltıldı */
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+QFrame#camera_frame:hover {
+    border-color: #70e0c0;
+    box-shadow: 0 0 10px rgba(112, 224, 192, 0.25);
+}
+
+/* İçerik yerleşimi */
+QLabel[camera_label] {
+    color: #a0b0d0;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 3px;                    /* preview ile label arası çok az */
+    padding: 2px 0;
+    text-align: center;
+}
+
+/* Önizleme label'ı kendisi */
+QLabel[preview] {   /* eğer preview QLabel'lerine objectName verirsen */
+    background: #000;
+    border: 1px solid #1e2538;
+    border-radius: 4px;
+}
+
+/* ── Sağ panel ── biraz daha dar ve sade ── */
+QFrame#right_panel {
+    background: #0d1122;
+    border: 1px solid #28314a;
+    border-radius: 10px;
+    padding: 12px 14px;
+}
+
+/* ── Alert Log ── temiz terminal ── */
+QTextEdit#alert_log {
+    background: #05070e;
+    color: #c8d8ff;
+    border: 1px solid #1e2a44;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 13.5px;
+    line-height: 1.55;
+}
+
+/* Alert renkleri – kontrast yüksek ama abartısız */
+QTextEdit#alert_log [style*="color:#ff5555"] { color: #ff7777 !important; font-weight: 600; }
+QTextEdit#alert_log [style*="color:#ffcc00"] { color: #ffdd77 !important; font-weight: 600; }
+QTextEdit#alert_log [style*="color:#44ccff"] { color: #77ddff !important; }
+QTextEdit#alert_log [style*="color:#cccccc"] { color: #b0c0e0 !important; font-style: italic; }
+
+/* ── ComboBox sade ── */
+QComboBox {
+    background: #141a38;
+    color: #d0e0ff;
+    border: 1px solid #3a4260;
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 13px;
+    min-height: 28px;
+}
+
+QComboBox:hover {
+    border-color: #70e0c0;
+}
+
+/* ── Scrollbar ince ve sade ── */
+QScrollBar:vertical {
+    background: transparent;
+    width: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background: rgba(112, 224, 192, 0.35);
+    border-radius: 3px;
+    min-height: 40px;
+}
+
+/* Butonlar (fullscreen kapatma vs) */
+QPushButton {
+    background: #c0392b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background: #e74c3c;
+}

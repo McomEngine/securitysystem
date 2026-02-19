@@ -1,0 +1,31 @@
+# Build ve binary dosyaları
+build/
+dist/
+*.app/
+*.pkg
+*.dmg
+Scanit.app/
+Scanit.pkg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Büyük model dosyaları (repo'ya ekleme!)
+*.mlpackage
+*.mlmodel
+yolo*.mlpackage
+*.onnx
+*.pt
+
+# macOS junk
+.DS_Store
+.AppleDouble
+
+# Diğer
+*.log
+venv/
+.venv/
+.env
